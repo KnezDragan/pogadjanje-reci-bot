@@ -1,0 +1,4 @@
+.env
+poeni.db
+__pycache__/
+*.pyc
